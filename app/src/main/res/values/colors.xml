@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0F1117</color>
+    <color name="toolbar_bg">#1A1D27</color>
+    <color name="card_bg">#1E2130</color>
+    <color name="card_bg_light">#252840</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="text_secondary">#8B90A8</color>
+
+    <color name="status_green">#2ECC71</color>
+    <color name="status_orange">#F39C12</color>
+    <color name="status_red">#E74C3C</color>
+
+    <color name="btn_plus">#27AE60</color>
+    <color name="btn_minus">#C0392B</color>
+
+    <color name="accent_blue">#2980B9</color>
+    <color name="accent_purple">#8E44AD</color>
+
+    <color name="tab_active">#3D5AFE</color>
+    <color name="tab_inactive">#2A2D3E</color>
+    <color name="tab_active_text">#FFFFFF</color>
+    <color name="tab_inactive_text">#8B90A8</color>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple worker/tools icon representation -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,24c-5.5,0-10,4.5-10,10s4.5,10,10,10s10-4.5,10-10S59.5,24,54,24z M54,48c-10,0-18,5.4-18,12v6h36v-6C72,53.4,64,48,54,48z"/>
+    <path
+        android:fillColor="#3D5AFE"
+        android:pathData="M24,44h8v4h-8z M76,44h8v4h-8z M50,76h8v4h-8z"/>
+</vector>

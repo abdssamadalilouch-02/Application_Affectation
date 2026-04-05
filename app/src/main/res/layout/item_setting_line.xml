@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="56dp"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingStart="12dp"
+    android:paddingEnd="12dp"
+    android:background="@color/card_bg">
+
+    <CheckBox
+        android:id="@+id/cbVisible"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="8dp"
+        android:buttonTint="@color/tab_active"/>
+
+    <TextView
+        android:id="@+id/tvLineName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Ligne 1"
+        android:textColor="@color/white"
+        android:textSize="15sp"/>
+
+    <EditText
+        android:id="@+id/etTarget"
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:hint="0"
+        android:inputType="number"
+        android:textColor="@color/white"
+        android:textColorHint="@color/text_secondary"
+        android:textSize="15sp"
+        android:gravity="center"
+        android:background="@drawable/input_bg"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
+        android:maxLength="4"/>
+
+</LinearLayout>

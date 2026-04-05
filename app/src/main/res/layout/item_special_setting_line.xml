@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="@color/card_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+        <CheckBox
+            android:id="@+id/cbVisible"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp"
+            android:buttonTint="@color/tab_active"
+            android:enabled="false"
+            android:checked="true"/>
+        <TextView
+            android:id="@+id/tvLineName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cer_IND_Montage"
+            android:textColor="@color/white"
+            android:textSize="15sp"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp">
+
+        <!-- Cerclage Target -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cerclage"
+                android:textColor="@color/text_secondary"
+                android:textSize="10sp"/>
+            <EditText
+                android:id="@+id/etTargetCer"
+                android:layout_width="60dp"
+                android:layout_height="wrap_content"
+                android:hint="0"
+                android:inputType="number"
+                android:textColor="@color/white"
+                android:background="@drawable/input_bg"
+                android:gravity="center"
+                android:padding="6dp"
+                android:textSize="13sp"/>
+        </LinearLayout>
+
+        <!-- Induser Target -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Induser"
+                android:textColor="@color/text_secondary"
+                android:textSize="10sp"/>
+            <EditText
+                android:id="@+id/etTargetInd"
+                android:layout_width="60dp"
+                android:layout_height="wrap_content"
+                android:hint="0"
+                android:inputType="number"
+                android:textColor="@color/white"
+                android:background="@drawable/input_bg"
+                android:gravity="center"
+                android:padding="6dp"
+                android:textSize="13sp"/>
+        </LinearLayout>
+
+        <!-- Montage Target -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Montage"
+                android:textColor="@color/text_secondary"
+                android:textSize="10sp"/>
+            <EditText
+                android:id="@+id/etTargetMon"
+                android:layout_width="60dp"
+                android:layout_height="wrap_content"
+                android:hint="0"
+                android:inputType="number"
+                android:textColor="@color/white"
+                android:background="@drawable/input_bg"
+                android:gravity="center"
+                android:padding="6dp"
+                android:textSize="13sp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
